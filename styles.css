@@ -7,9 +7,9 @@ header {
     padding: 15px 10px;
 }
 header img.logo {
-    width: 100px !important;
-    height: 100px !important;
-    max-width: 100px;
+    width: 20px !important;
+    height: 20px !important;
+    max-width: 30px;
     object-fit: contain;
     display: block;
     margin: 0 auto 8px;
